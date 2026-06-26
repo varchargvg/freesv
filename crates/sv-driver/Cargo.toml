@@ -1,0 +1,11 @@
+[package]
+name = "sv-driver"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+sv-lexer = { workspace = true }
+sv-parser = { workspace = true }
+sv-preprocessor = { workspace = true }
+sv-sema = { workspace = true }
+sv-sim = { workspace = true }

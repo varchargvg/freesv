@@ -1,0 +1,7 @@
+[package]
+name = "sv-sim"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+sv-parser = { path = "../sv-parser" }

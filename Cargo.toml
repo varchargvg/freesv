@@ -1,0 +1,18 @@
+[workspace]
+members = [
+    "crates/sv-preprocessor",
+    "crates/sv-lexer",
+    "crates/sv-parser",
+    "crates/sv-sema",
+    "crates/sv-sim",
+    "crates/sv-driver",
+]
+resolver = "2"
+
+[workspace.dependencies]
+sv-preprocessor = { path = "crates/sv-preprocessor" }
+sv-lexer = { path = "crates/sv-lexer" }
+sv-parser = { path = "crates/sv-parser" }
+sv-sema = { path = "crates/sv-sema" }
+sv-sim = { path = "crates/sv-sim" }
+
