@@ -1,0 +1,7 @@
+[package]
+name = "sv-parser"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+sv-lexer = { workspace = true }
