@@ -16,3 +16,6 @@ sv-parser = { path = "crates/sv-parser" }
 sv-sema = { path = "crates/sv-sema" }
 sv-sim = { path = "crates/sv-sim" }
 
+
+[workspace.package]
+license = "MIT"
